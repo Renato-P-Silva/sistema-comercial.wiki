@@ -1,23 +1,27 @@
-[Andrei:](https://github.com)
+[Andrei Lima:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
-[Alana:](https://github.com)
+[Alana Tenório:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
-[Cezar:](https://github.com)
+[Cezar Araújo:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
-[Elysson:](https://github.com)
+[Elyson Romeiro:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
-[Gabrielle:](https://github.com)
+[Gabrielle Amorim:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
-[Issac:](https://github.com)
+[Isaac Braga:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
 [Neilton:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
-[Renato:](https://github.com/Renato-P-Silva)
+[Renato Silva:](https://github.com/Renato-P-Silva)
   * Graduando em Ciência da Computação - UFRPE/UAG 
+
+[Victor Souto:](https://github.com/)
+  * Graduando em Ciência da Computação - UFRPE/UAG 
+
