@@ -16,6 +16,9 @@
 [Isaac Braga:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
+[Matheus Noronha](https://github.com/)
+  * Graduando em Ciência da Computação - UFRPE/UAG 
+
 [Neilton:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
