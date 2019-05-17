@@ -13,13 +13,16 @@
 [Gabrielle Amorim:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
+[Geovânio](https://github.com/)
+  * Graduando em Ciência da Computação - UFRPE/UAG 
+
 [Isaac Braga:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
 [Matheus Noronha](https://github.com/)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
-[Neilton:](https://github.com)
+[José Neilton:](https://github.com)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
 [Renato Silva:](https://github.com/Renato-P-Silva)
