@@ -3,7 +3,7 @@ Seja Bem vindo a Wiki do sisComercial!
 
 
 O sistema foi desenvolvido para a disciplina "Gerenciamento de Projeto de Software" do curso de Bacharelado em Ciência da Computação da UFRPE-UAG. 
-Nesta Wiki você encontrará todos os detalhes referentes ao projeto, como o [Plano de Projeto](https://drive.google.com/open?id=15IArxuD3QFqAXmHvasj7HORbPyuR9CaG), [Historias de Usuario](https://www.pivotaltracker.com/n/projects/2349083) e outras informações.
+Nesta Wiki você encontrará todos os detalhes referentes ao projeto, como o [Plano de Projeto](https://drive.google.com/open?id=1M6uex4mtClMo43y2Gypv4lMburr5BOfb), [Historias de Usuario](https://www.pivotaltracker.com/n/projects/2349083) e outras informações.
 
  
 
